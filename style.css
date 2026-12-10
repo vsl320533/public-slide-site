@@ -384,3 +384,609 @@ body {
   font-weight: 600;
   margin-top: 12px;
 }
+
+/* ==================== PAYMENT FORM (FULL CSS) ==================== */
+.payment-section {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px 18px;
+  margin-top: 22px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+  color: #1e293b;
+}
+
+.payment-header h2 {
+  font-size: 1.2rem;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.payment-header p {
+  font-size: 0.88rem;
+  color: #64748b;
+  margin-bottom: 16px;
+}
+
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+.form-label {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.currency-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.currency-toggle {
+  display: inline-flex;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  padding: 2px;
+  gap: 2px;
+}
+
+.currency-btn {
+  border: none;
+  background: transparent;
+  color: #334155;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.currency-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  color: #0f172a;
+  background: #ffffff;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+.amount-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.amount-btn {
+  padding: 9px 8px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #0f172a;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.amount-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.method-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.method-btn {
+  padding: 10px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  background: #f1f5f9;
+  color: #1e293b;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.method-btn.active {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+.method-panel {
+  display: none;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.method-panel.active {
+  display: block;
+}
+
+.qr-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+.qr-image {
+  width: 132px;
+  height: 132px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  padding: 6px;
+}
+
+.bank-details {
+  flex: 1;
+  min-width: 210px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #1e293b;
+}
+
+.info-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.info-label {
+  min-width: 105px;
+  font-weight: 700;
+  color: #334155;
+}
+
+.info-value {
+  flex: 1;
+  color: #0f172a;
+}
+
+.accounts-aligned-box {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 8px;
+}
+
+.account-row {
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: 0.2s;
+}
+
+.account-row.active-account {
+  background: #eff6ff;
+  border-color: #93c5fd;
+}
+
+.acc-badge {
+  display: inline-block;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 6px;
+  border-radius: 6px;
+  background: #dcfce7;
+  color: #166534;
+}
+
+.acc-badge.khr-badge {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.acc-number {
+  font-family: monospace, 'Kantumruy Pro', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: 0.5px;
+  text-align: left;
+}
+
+.copy-mini-btn {
+  padding: 4px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: #f8fafc;
+  color: #0f172a;
+  
+/* ==================== PAYMENT FORM (CLEAN FRONT-END STYLE) ==================== */
+.payment-section {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 22px 18px;
+  margin-top: 22px;
+  box-shadow: 0 14px 32px rgba(2, 6, 23, 0.28);
+  border: 1px solid #e2e8f0;
+  color: #1e293b;
+}
+
+.payment-header h2 {
+  font-size: 1.22rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 5px;
+  line-height: 1.35;
+}
+
+.payment-header p {
+  font-size: 0.88rem;
+  color: #64748b;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+.form-label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.4;
+}
+
+/* ជួរជ្រើសរើសរូបិយប័ណ្ណ USD / KHR */
+.currency-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.currency-toggle {
+  display: inline-flex;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 3px;
+  gap: 3px;
+}
+
+.currency-btn {
+  border: none;
+  background: transparent;
+  color: #334155;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 5px 11px;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.currency-btn:hover {
+  background: #e2e8f0;
+}
+
+.currency-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+/* ប្រអប់ Preset ចំនួនទឹកប្រាក់ (ការពារកុំឱ្យ ៛ ចុះបន្ទាត់) */
+.amount-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.amount-btn {
+  padding: 10px 6px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 11px;
+  background: #f8fafc;
+  color: #0f172a;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.88rem;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.amount-btn:hover {
+  background: #eff6ff;
+  border-color: #93c5fd;
+}
+
+.amount-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+}
+
+/* Input ផ្សេងៗ */
+.form-input {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 11px;
+  font-family: inherit;
+  font-size: 0.94rem;
+  color: #0f172a;
+  background: #ffffff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+/* ជ្រើសរើសវិធីទូទាត់ */
+.method-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.method-btn {
+  padding: 11px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 11px;
+  background: #f8fafc;
+  color: #1e293b;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.method-btn:hover {
+  background: #e2e8f0;
+}
+
+.method-btn.active {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+/* ផ្ទាំង QR / ធនាគារ និង PayPal */
+.method-panel {
+  display: none;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 15px;
+  padding: 14px;
+}
+
+.method-panel.active {
+  display: block;
+}
+
+.qr-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+.qr-image {
+  width: 132px;
+  height: 132px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  padding: 6px;
+}
+
+.bank-details {
+  flex: 1;
+  min-width: 210px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #1e293b;
+}
+
+.info-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.info-label {
+  min-width: 108px;
+  font-weight: 700;
+  color: #334155;
+}
+
+.info-value {
+  flex: 1;
+  color: #0f172a;
+}
+
+/* តម្រឹមលេខគណនី USD និង KHR ស្មើគ្នា */
+.accounts-aligned-box {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 9px;
+}
+
+.account-row {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.account-row.active-account {
+  background: #eff6ff;
+  border-color: #93c5fd;
+}
+
+.acc-badge {
+  display: inline-block;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 6px;
+  border-radius: 6px;
+  background: #dcfce7;
+  color: #166534;
+}
+
+.acc-badge.khr-badge {
+  background: #fef3c7;
+  color: #92400e;
+}
+.acc-number {
+  font-family: monospace, 'Kantumruy Pro', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.copy-mini-btn {
+  padding: 5px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.copy-mini-btn:hover {
+  background: #e2e8f0;
+}
+
+.pay-summary {
+  color: #15803d;
+  font-size: 0.98rem;
+}
+
+.paypal-desc {
+  font-size: 0.88rem;
+  color: #334155;
+  margin-bottom: 12px;
+  line-height: 1.55;
+}
+
+.paypal-link-btn,
+.submit-pay-btn {
+  display: block;
+  width: 100%;
+  padding: 11px 14px;
+}
+
+.payment-receipt {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1e3a8a;
+  border-radius: 12px;
+  padding: 13px 14px;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+/* កែសម្រួលសម្រាប់អេក្រង់តូច (ទូរស័ព្ទចង្អៀត) */
+@media (max-width: 400px) {
+  .amount-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .qr-image {
+    width: 100%;
+    height: 150px;
+  }
+}
+
