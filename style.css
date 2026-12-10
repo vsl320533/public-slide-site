@@ -890,15 +890,23 @@ body {
 }
 
 .account-row {
-  display: grid;
-  grid-template-columns: 42px minmax(0, 1fr) auto;
+  display: flex;
   align-items: center;
-  gap: 6px;
-  padding: 6px 8px;
-  border-radius: 9px;
-  border: 1px solid transparent;
-  transition: background-color 0.2s, border-color 0.2s;
+  gap: 8px;
 }
+
+.account-number {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  font-size: 16px;
+}
+
+.copy-btn {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
 
 .account-row.active-account {
   background: #eff6ff;
@@ -990,3 +998,36 @@ body {
   }
 }
 
+/* រក្សាជួរគណនី USD និង KHR ឱ្យនៅមួយបន្ទាត់ស្មើគ្នាលើទូរសព្ទ */
+.accounts-aligned-box .account-row,
+#rowAccountUSD,
+#rowAccountKHR {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 6px;
+}
+
+/* ស្លាក USD / KHR និងប៊ូតុង ចម្លង៖ មិនឱ្យបង្រួម ឬរុញលេខធ្លាក់បន្ទាត់ */
+.accounts-aligned-box .acc-badge,
+.accounts-aligned-box .copy-mini-btn,
+#copyBtnUSD,
+#copyBtnKHR {
+  flex: 0 0 auto;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* លេខគណនី USD / KHR៖ មិនបំបែកបន្ទាត់ និងបត់បែនទំហំតាមទទឹងអេក្រង់ */
+.accounts-aligned-box .acc-number,
+#accNumUSD,
+#accNumKHR {
+  flex: 1 1 auto;
+  min-width: 0;
+  white-space: nowrap;
+  font-size: clamp(13px, 4.1vw, 17px);
+  line-height: 1.2;
+  letter-spacing: -0.2px;
+  text-align: center;
+}
